@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Nope</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Nope</h1>
+
+  <button id="add-current-page">Ajouter cette page</button>
+
+  <form id="add-manual-form">
+    <input type="text" id="manual-url-input" placeholder="https://exemple.com/page" autocomplete="off">
+    <button type="submit">Ajouter</button>
+  </form>
+  <p id="form-error" class="error" hidden></p>
+
+  <ul id="link-list"></ul>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

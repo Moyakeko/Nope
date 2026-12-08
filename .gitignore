@@ -1,0 +1,38 @@
+# >>> harnais:guard start
+# Secrets — jamais versionnés (le socle les bloque aussi en lecture)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials*.json
+# Historique local Claude Code (extraits bruts de transcript, potentiellement sensibles)
+.claude/session-log.md
+# Config Claude Code propre à la machine
+.claude/settings.local.json
+# État local du hook de notification desktop (timestamps/compteurs par session)
+.claude/notify-state.json
+# État local des watchdogs (snapshot statusline + flags de seuils)
+.claude/statusline-snapshot.json
+.claude/watchdog-state.json
+# État local du hook update-check.js (throttle 24h, dernier tag connu)
+.claude/harnais-update-check.json
+# Télémétrie locale du socle (V1.10) — grossit vite, voulu, voir CLAUDE.md
+.claude/harnais-metrics.jsonl
+# <<< harnais:guard end
+
+# Dépendances / bruit (à adapter à la stack)
+node_modules/
+__pycache__/
+venv/
+.venv/
+target/
+dist/
+build/
+
+# Sauvegardes locales de mise à jour du socle
+*.harnais-bak
+.claude/notify-state.json.tmp-*
